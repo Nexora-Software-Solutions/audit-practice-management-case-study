@@ -18,8 +18,27 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Fails the build on any broken link. Screenshots are excluded here
+      # and reported by the next step instead.
       - name: Check Markdown links (offline, repository files only)
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --offline --no-progress './**/*.md'
+          args: --offline --no-progress --exclude 'docs/screenshots/' './**/*.md'
           fail: true
+
+      # Lists referenced screenshots that don't exist yet, as warnings.
+      # All must be present before the repository is made public.
+      - name: Report missing screenshots
+        run: |
+          missing=0
+          for ref in $(grep -rhoE 'screenshots/[A-Za-z0-9._-]+\.png' README.md docs/*.md | sort -u); do
+            if [ ! -f "docs/$ref" ]; then
+              echo "::warning title=Missing screenshot::docs/$ref is referenced but not added yet"
+              missing=$((missing + 1))
+            fi
+          done
+          if [ "$missing" -eq 0 ]; then
+            echo "✅ All referenced screenshots are present." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "⚠️ $missing referenced screenshot(s) missing. Add them before making the repository public." >> "$GITHUB_STEP_SUMMARY"
+          fi
