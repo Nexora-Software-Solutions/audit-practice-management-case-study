@@ -46,7 +46,7 @@ stateDiagram-v2
 
 1. **Create.** The user fills in the module's add form. The API sets the category and generates the next sequential code for that module (for example `AUD-AS 000042`).
 2. **Work.** The user moves the process stage forward, records payments (full, partial or by cheque), adds officers or staff where relevant, and attaches documents.
-3. **Track.** Unpaid and partially paid work appears in **Outstanding Balances**, and actions are written to the activity log.
+3. **Track.** Unpaid and partially paid work counts towards outstanding balances, and actions are written to the activity log.
 4. **Report.** A PDF of the record can be generated at any point.
 5. **Delete and restore.** Deleting is soft, so the record can be restored. Anything left deleted for 30 days is purged.
 

@@ -103,9 +103,7 @@ Each filing tracks the client, tax identification, the period (number and type),
 
 - Every engagement carries a subtotal, discount, total, payment option (online, cash, cheque or transfer) and payment status (paid, unpaid or partial).
 - Cheque details (bank, number, date, amount, status) are recorded on the engagement.
-- The **Outstanding Balances** view brings together unpaid and partially paid work across all modules, with overdue amounts, days overdue, pending cheques and collection history.
-
-![Outstanding balances](screenshots/11-outstanding-balances.png)
+- Outstanding balances are shown on the dashboard, on each client profile and on the engagement record.
 
 ## Documents
 

@@ -76,7 +76,7 @@ flowchart LR
 | **Audit & Accounts** | Audit & Assurance, Internal Audit, Internal Control, Forensic Audit, Management Accounts, Tax Accounts, Others |
 | **Tax Filing** | VAT, CIT, IIT, WHT, SSCL and other filings, with filing periods and payment status |
 | **Secretarial & Advisory** | Company Registration, BOI, EPF/ETF and staff, Form 15, Business Plans, HR Consulting, Import/Export, Trade Licenses, Trademarks, Others |
-| **Finance** | Totals, discounts, partial payments, cheque details and an outstanding-balances view |
+| **Finance** | Totals, discounts, partial payments, cheque details and outstanding balances |
 | **Documents** | Upload, preview, download and delete attachments on clients and records |
 | **Governance** | Edits approved by one-time code, activity log, in-app notifications, team management |
 | **Reporting** | Dashboard, global module search, one-click PDF report for any record |
